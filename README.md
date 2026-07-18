@@ -52,9 +52,7 @@ make
 
 ## Aperçu du rendu
 
-*(Note : Les images générées par le programme sont au format `.ppm` et se trouvent dans le dossier `screenshots/`. Voici un exemple de rendu une fois converti au format PNG/JPG)*.
-
-![Aperçu d'un rendu](screenshots/render_example.png)
+*(Note : Les images générées par le programme sont au format `.ppm` et se trouvent dans le dossier `screenshots/`.)*.
 
 ## Membres de l'équipe
 - Jawed Lahrouri
