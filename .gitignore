@@ -1,0 +1,9 @@
+raytracer
+*.o
+*.so
+output.ppm
+*.json
+vgcore.*
+*.ppm
+*cache/
+json_file/*
